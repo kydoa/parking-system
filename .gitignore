@@ -11,6 +11,10 @@
 # BlueJ files
 *.ctxt
 
+### Vaadin ###
+EstacionamentoPUCRS/frontend/
+
+
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
 

@@ -24,8 +24,6 @@ This repository contains a Java-based parking management application used as a c
 ## Repository Structure
 
 - [EstacionamentoPUCRS](EstacionamentoPUCRS): main application (Spring Boot + Vaadin).
-- [create-project.sh](create-project.sh): script to generate a basic Maven/Java project.
-- [create-vaadin-project.sh](create-vaadin-project.sh): script to generate a Maven/Spring Boot/Vaadin project.
 
 ## How To Get Started
 
@@ -62,22 +60,6 @@ Application available at:
 1. Open the Home screen and go to Clientes to register a customer.
 2. Go to Estacionamento to register a vehicle entry or exit.
 3. Check Financeiro and Gerencial for revenue and reporting views.
-
-## Scripts To Create New Projects
-
-### Basic Java Project
-
-```bash
-chmod +x create-project.sh
-./create-project.sh com.example my-project
-```
-
-### Vaadin + Spring Boot Project
-
-```bash
-chmod +x create-vaadin-project.sh
-./create-vaadin-project.sh com.example my-project
-```
 
 ## Where To Get Help
 

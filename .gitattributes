@@ -1,0 +1,6 @@
+# Exclude generated and vendored files from language statistics
+EstacionamentoPUCRS/frontend/generated/ linguist-vendored
+*.js linguist-vendored
+*.ts linguist-vendored
+*.html linguist-vendored
+*.sh linguist-vendored
